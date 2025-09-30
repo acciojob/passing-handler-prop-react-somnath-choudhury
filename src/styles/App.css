@@ -1,53 +1,66 @@
-html, body {
-    height: 100%;
-    background-color: #3c415e;
-}
-
-#master {
-    height: 75%;
-    vertical-align: baseline;
-    padding-top: 10%;
-}
-
-#root {
-    height: 100%;
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #2b2f3a;
+  color: white;
+  text-align: center;
 }
 
 .heading {
-    color: white;
-    text-align: center;
-    position: relative;
-    top: -15%;
+  margin: 20px;
+  font-size: 16px;
 }
 
-.holder {
-    display: flex;
-    margin: auto;
-    width: fit-content;
+.row {
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+  gap: 15px;
 }
 
-button {
-    padding: 15px 32px;
-    text-align: center;
-    text-decoration: none;
-    display: inline-block;
-    font-size: 16px;
-    margin: 14px 12px;
-    cursor: pointer;
-    border-radius: 4px;
-}
-
+/* Buttons */
 .btn-blue {
-    background: rgb(34, 193, 195);
-    color: black;
+  background: rgb(34, 193, 195);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 5px;
 }
 
 .btn-orange {
-    background: rgb(221, 112, 18);
-    color: black;
+  background: rgb(221, 112, 18);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 5px;
 }
 
 .btn-green {
-    background: rgb(44, 209, 88);
-    color: black;
+  background: rgb(44, 209, 88);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+/* Selection boxes */
+.fix-box {
+  width: 200px;
+  height: 200px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+  background: gray; /* default */
+  cursor: pointer;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.4);
 }
